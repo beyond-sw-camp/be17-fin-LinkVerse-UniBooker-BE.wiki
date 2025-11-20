@@ -167,3 +167,5 @@ Kaniko 이미지 빌드 | 모든 레이어 재빌드 | 캐시 기반 레이어 �
 Gradle/Kaniko 캐시 기반 성능 최적화와 GitOps 기반 배포 구조를 도입함으로써<br>
 <strong>성능, 안정성, 확장성 모두 개선된 CI/CD 체계를 구축할 수 있었다.</strong></p>
 <hr>
+
+[CICD 매니페스트 파일, 젠킨스 파일 보러가기](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-BE/tree/feature/%23210_msa_integration_main/cicd)
