@@ -19,9 +19,5 @@
 </details>
 
 <details>
-<summary><h2>기술적 고민</h2></summary>
-</details>
-
-<details>
 <summary><h2>성능 개선</h2></summary>
 </details>
