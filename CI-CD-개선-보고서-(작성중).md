@@ -35,7 +35,7 @@ MSA 전환 이후 서비스가 다수로 분리되면서, 각 서비스가 독�
 Jenkins 직접 배포 | 배포 실패/롤백 로직 유지보수 어려움
 Blue-Green 부담 | Shell로 직접 구현해야 함
 
-<h2>3. 개선 목표></h2>
+<h2>3. 개선 목표</h2>
 MSA 구조에 맞춘 서비스 단위 빌드·배포 체계 확립
 
 Gradle 및 Kaniko 캐시 활용으로 빌드 속도 최적화
@@ -43,7 +43,6 @@ Gradle 및 Kaniko 캐시 활용으로 빌드 속도 최적화
 GitOps 기반 선언적 배포 자동화 구축
 
 배포 안정성을 위한 Argo Rollouts 적용
-
 
 <h2>4. 개선 내용</h2>
 <h3 data-start="1003" data-end="1044">✅ 개선 1. <strong data-start="1019" data-end="1044">Gradle &amp; Kaniko 캐시 도입</strong></h3>
@@ -73,6 +72,7 @@ GitOps 기반 선언적 배포 자동화 구축
 </span></span></code></div></div></pre>
 <h4 data-start="1458" data-end="1469"><strong data-start="1463" data-end="1469">효과</strong></h4>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+
 항목 | 개선 전 | 개선 후
 -- | -- | --
 Gradle 빌드 | 의존성 매번 재다운로드 | 캐시 재사용 (60~80% 감소)
