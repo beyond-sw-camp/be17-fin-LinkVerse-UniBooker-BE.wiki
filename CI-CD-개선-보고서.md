@@ -45,6 +45,11 @@ GitOps 기반 선언적 배포 자동화 구축
 배포 안정성을 위한 Argo Rollouts 적용
 
 <h2>4. 개선 내용</h2>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c7616e42-1bb7-45a5-abae-280fe8e8a70c" width="400px">
+</p>
+
 <h3 data-start="1003" data-end="1044">✅ 개선 1. <strong data-start="1019" data-end="1044">Gradle &amp; Kaniko 캐시 도입</strong></h3>
 <h4 data-start="1046" data-end="1059"><strong data-start="1051" data-end="1059">개선 전</strong></h4>
 <ul data-start="1060" data-end="1167">
