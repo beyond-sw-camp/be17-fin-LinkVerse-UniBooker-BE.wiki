@@ -81,8 +81,10 @@ Kaniko 이미지 빌드 | 모든 레이어 재빌드 | 캐시 기반 레이어 �
 
 </div></div>
 
-<img width="1470" height="794" alt="스크린샷 2025-11-20 오전 10 32 33" src="https://github.com/user-attachments/assets/ed8f70a7-72f0-492b-b0e3-e5c0a73decab" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ed8f70a7-72f0-492b-b0e3-e5c0a73decab" width="400px">
+</p>
 
 
 
