@@ -80,6 +80,7 @@ Kaniko 이미지 빌드 | 모든 레이어 재빌드 | 캐시 기반 레이어 �
 전체 빌드 시간 | 4~6분 | 1.5~3분
 
 </div></div>
+<img width="978" height="321" alt="스크린샷 2025-03-13 오후 5 17 23" src="https://github.com/user-attachments/assets/c7d325a1-074d-4e9f-8002-8c9fb44ec9cf" />
 
 
 
