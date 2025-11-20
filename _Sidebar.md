@@ -7,7 +7,7 @@
 4. [WBS](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-BE/wiki/4.-WBS)
 5. [ERD](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-BE/wiki/5.-ERD)
 6. [Swagger UI](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-BE/wiki/6.-Swagger-UI)
-7. [CI/CD 계획서](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-BE/wiki/9.-CI-CD-%EA%B3%84%ED%9A%8D%EC%84%9C)
+7. [CI/CD 계획서](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-BE/wiki/7.-CI-CD-%EA%B3%84%ED%9A%8D%EC%84%9C)
 8. [통합 테스트 결과서](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-BE/wiki/%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC%EC%84%9C)
 </details>
 
