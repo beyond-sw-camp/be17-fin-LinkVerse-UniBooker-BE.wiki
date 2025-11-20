@@ -81,7 +81,45 @@ Kaniko 이미지 빌드 | 모든 레이어 재빌드 | 캐시 기반 레이어 �
 
 </div></div>
 
+<h3 data-start="1652" data-end="1710"> ✅ 개선 2. <strong data-start="1668" data-end="1710">Argo CD + Argo Rollouts 도입 (GitOps 전환)</strong></h3>
+<h4 data-start="1712" data-end="1725"><strong data-start="1717" data-end="1725">개선 전</strong></h4>
+<ul data-start="1726" data-end="1829">
+<li data-start="1726" data-end="1756">
+<p data-start="1728" data-end="1756">Jenkins가 Kubernetes에 직접 배포</p>
+</li>
+<li data-start="1757" data-end="1785">
+<p data-start="1759" data-end="1785">Blue/Green 로직을 Shell로 구현</p>
+</li>
+<li data-start="1786" data-end="1808">
+<p data-start="1788" data-end="1808">배포 이력 Git에 저장되지 않음</p>
+</li>
+<li data-start="1809" data-end="1829">
+<p data-start="1811" data-end="1829">Jenkins 장애 시 배포 불가</p>
+</li>
+</ul>
+<h4 data-start="1831" data-end="1844"><strong data-start="1836" data-end="1844">개선 후</strong></h4>
+<ul data-start="1845" data-end="1973">
+<li data-start="1845" data-end="1888">
+<p data-start="1847" data-end="1888">Jenkins → <strong data-start="1857" data-end="1888">이미지 빌드 + Git 리포지토리 업데이트만 수행</strong></p>
+</li>
+<li data-start="1889" data-end="1929">
+<p data-start="1891" data-end="1929">Argo CD → Git 변경 자동 감지 후 Kubernetes 배포</p>
+</li>
+<li data-start="1930" data-end="1973">
+<p data-start="1932" data-end="1973">Argo Rollouts → Blue/Green 및 Canary 자동 제어</p>
+</li>
+</ul>
+<h4 data-start="1975" data-end="1986"><strong data-start="1980" data-end="1986">효과</strong></h4>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 
+항목 | 개선 전 | 개선 후
+-- | -- | --
+배포 방식 | Jenkins 직접 배포 | GitOps 자동 배포
+배포 전략 | Shell 기반 Blue/Green | Rollouts 기반 Blue/Green & Canary
+롤백 | 수동 처리 | 자동 롤백 기능 제공
+관리성 | 스크립트 유지보수 필요 | 선언적 YAML 관리
+
+</div></div>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ed8f70a7-72f0-492b-b0e3-e5c0a73decab" width="800px">
 </p>
