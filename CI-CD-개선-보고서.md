@@ -1,6 +1,3 @@
-<html><head></head><body><p>아래는 <strong>전체 내용을 마크다운(Markdown)</strong> 형식으로 깔끔하게 정리한 버전이다.<br>
-문서 그대로 복붙하면 바로 GitHub·Notion·보고서에 사용 가능함.</p>
-<hr>
 <h1>🔧 <strong>CI/CD 개선 보고서 (모놀리식 → MSA 전환 기반)</strong></h1>
 <hr>
 <h2>## <strong>1. 배경</strong></h2>
